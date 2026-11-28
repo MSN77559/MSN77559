@@ -1,6 +1,7 @@
 <!-- 【这里粘贴居中横幅自我介绍】 -->
 <div align="center">
 <h2>Hi 👋, I'm MSN</h2>
+<p><i>Let it bloom in time</i></p>
 </div>
 
 ### 🧑‍💻 About me
